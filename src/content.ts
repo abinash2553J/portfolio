@@ -177,9 +177,6 @@ export const MORE: MoreProject[] = [
     summary: 'Explainable accident-likelihood model: 1D-CNN features into gradient-boosted trees, with SHAP explanations.',
     stack: 'Python · 1D-CNN · XGBoost · SHAP',
   },
-]
-
-
   {
     name: 'Locus',
     kind: 'Privacy-first browser workspace, 2026',
@@ -204,6 +201,7 @@ export const MORE: MoreProject[] = [
     stack: 'Python · FastAPI · RAG · MiniLM · ChromaDB · WebSockets · OpenAI-compatible LLMs',
     href: `${GITHUB}/supportpilot`,
   },
+]
 
 export const NAV = [
   { path: '/work', label: 'Work', key: 'w' },
