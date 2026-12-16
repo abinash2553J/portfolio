@@ -179,6 +179,32 @@ export const MORE: MoreProject[] = [
   },
 ]
 
+
+  {
+    name: 'Locus',
+    kind: 'Privacy-first browser workspace, 2026',
+    summary:
+      'Turns every new tab into a calm personal workspace for bookmark boards, notes, tasks, habits, calendar and Pomodoro focus. Personal data stays in browser storage with no account, server or analytics dependency.',
+    stack: 'React · TypeScript · Vite · Chrome Extension Manifest V3',
+    href: `${GITHUB}/Locus`,
+  },
+  {
+    name: 'Takumi',
+    kind: 'Agentic collaborative workspace, 2026',
+    summary:
+      'A team workspace where an AI agent plans across an editable document and visual canvas—generating database schemas and diagrams, with collaborative editing, kanban, share links and PDF export.',
+    stack: 'Next.js · TypeScript · PostgreSQL · Prisma · Gemini · tldraw · BlockNote · Yjs · Clerk',
+    href: `${GITHUB}/takumi`,
+  },
+  {
+    name: 'SupportPilot',
+    kind: 'AI customer-support agent, 2026',
+    summary:
+      'A documentation-grounded support agent that retrieves cited answers, performs multi-step tool workflows, and escalates uncertain or human-needed cases. Includes streamed chat and confirmation before destructive actions.',
+    stack: 'Python · FastAPI · RAG · MiniLM · ChromaDB · WebSockets · OpenAI-compatible LLMs',
+    href: `${GITHUB}/supportpilot`,
+  },
+
 export const NAV = [
   { path: '/work', label: 'Work', key: 'w' },
   { path: '/open-source', label: 'Open source', key: 'o' },
